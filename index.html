@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>Push the Cheese</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="board" aria-label="Push the Cheese game board">
+  <div id="half-red" class="half" aria-label="Red side"></div>
+  <div id="half-blue" class="half" aria-label="Blue side"></div>
+  <div id="score-red" class="score" aria-live="polite">0</div>
+  <div id="score-blue" class="score" aria-live="polite">0</div>
+  <div id="cheese" role="img" aria-label="cheese">
+    <svg viewBox="0 0 64 64" width="64" height="64" aria-hidden="true">
+      <path d="M6 44 L58 20 L58 44 Q58 50 52 50 L12 50 Q6 50 6 44 Z" fill="#f7c948" stroke="#d99a1b" stroke-width="2"/>
+      <circle cx="22" cy="40" r="4" fill="#d99a1b"/>
+      <circle cx="38" cy="34" r="3" fill="#d99a1b"/>
+      <circle cx="48" cy="42" r="3.5" fill="#d99a1b"/>
+      <circle cx="30" cy="45" r="2" fill="#d99a1b"/>
+    </svg>
+  </div>
+  <div id="overlay" class="overlay">
+    <div class="dialog" role="alertdialog" aria-labelledby="overlay-title">
+      <h1 id="overlay-title">Instructions</h1>
+      <p id="overlay-body">Welcome.
+Push the cheese to the opponent's side by tapping on your side.
+The score is read from red side then blue side.
+First to 3 wins. Good luck!</p>
+      <button id="overlay-button" type="button">Yep</button>
+    </div>
+  </div>
+</main>
+<script src="game.js"></script>
+</body>
+</html>
