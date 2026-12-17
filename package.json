@@ -1,0 +1,10 @@
+{
+  "name": "push-the-cheese-web",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Web version of Push the Cheese 2 - two players, one screen, first to 3 wins.",
+  "scripts": {
+    "check": "node --check game.js",
+    "test": "node --test"
+  }
+}
