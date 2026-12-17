@@ -1,2 +1,40 @@
-# push-the-cheese-web
-Push the Cheese, web version: two players, one screen, first to 3 wins.
+# Push the Cheese (web)
+
+Two players, one screen. Each player taps their own half of the screen to
+shove the cheese toward the opponent's edge. Get the cheese past the edge to
+score. First to 3 wins.
+
+A web port of **Push the Cheese 2** (Solar2D/Lua, private repo
+`ionisingTuna/push-the-cheese-2`). Same rules, same 15-pixels-per-tap shove.
+
+## Run it
+
+No build step, no dependencies - it's a static page:
+
+- open `index.html` in a browser, or
+- serve the folder (`python3 -m http.server`, `npx serve`, ...) and open the URL.
+
+Landscape works best. Made for touch, but a mouse or keyboard works too.
+
+## Controls
+
+- **Red** (left half): tap/click the left half, or press `A`
+- **Blue** (right half): tap/click the right half, or press `L`
+
+## Sound
+
+The original played recorded voice lines for the score ("nil", "one", "two",
+"one all", "two all", "red wins", "blue wins"). Those recordings stay in the
+original repo; this version reads the same calls aloud with the Web Speech
+API (`speechSynthesis`). On a browser without speech synthesis the game plays
+fine silently.
+
+## Development
+
+- `npm run check` - syntax-check `game.js`
+- `npm test` - run the game-logic tests (`node:test`, no dependencies)
+
+`game.js` keeps the game logic (scoring, announcements, win condition, tap
+physics) in pure functions at the top so the tests can exercise it without a
+browser; the DOM wiring sits below. CI runs both commands on every push and
+pull request.
