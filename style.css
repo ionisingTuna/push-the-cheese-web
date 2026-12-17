@@ -1,0 +1,83 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html, body { height: 100%; overflow: hidden; }
+
+body {
+  font-family: "Major Mono Display", "Courier New", monospace;
+  background: #1c1c24;
+  color: #fff;
+  -webkit-user-select: none;
+  user-select: none;
+  touch-action: manipulation;
+}
+
+#board {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  height: 100dvh;
+  overflow: hidden;
+}
+
+.half { position: absolute; top: 0; bottom: 0; width: 50%; }
+
+#half-red  { left: 0;  background: #3a1d22; }
+#half-blue { right: 0; background: #1d2740; }
+
+.score {
+  position: absolute;
+  top: 24px;
+  font-size: 48px;
+  pointer-events: none;
+}
+
+#score-red  { left: 25%;  transform: translateX(-50%); color: #ff4040; }
+#score-blue { left: 75%;  transform: translateX(-50%); color: #4066ff; }
+
+#cheese {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 64px;
+  height: 64px;
+  pointer-events: none;
+  transition: left 60ms linear;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.65);
+}
+
+.overlay.hidden { display: none; }
+
+.dialog {
+  background: #26262f;
+  border: 1px solid #44444f;
+  border-radius: 12px;
+  padding: 28px 32px;
+  max-width: 420px;
+  text-align: center;
+}
+
+.dialog h1 { font-size: 22px; margin-bottom: 14px; }
+
+.dialog p { font-size: 15px; line-height: 1.5; white-space: pre-line; margin-bottom: 20px; }
+
+.dialog button {
+  font: inherit;
+  font-size: 16px;
+  padding: 10px 28px;
+  border: none;
+  border-radius: 8px;
+  background: #ffb02e;
+  color: #1c1c24;
+  cursor: pointer;
+}
+
+.dialog button:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
