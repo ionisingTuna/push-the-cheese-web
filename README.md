@@ -1,5 +1,7 @@
 # Push the Cheese (web)
 
+> Promo video: [Watch the 8 second promo](promo/promo.mp4)
+
 Two players, one screen. Each player taps their own half of the screen to
 shove the cheese toward the opponent's edge. Get the cheese past the edge to
 score. First to 3 wins.
