@@ -7,6 +7,12 @@ score. First to 3 wins.
 A web port of **Push the Cheese 2** (Solar2D/Lua, private repo
 `ionisingTuna/push-the-cheese-2`). Same rules, same 15-pixels-per-tap shove.
 
+## Screenshots
+
+![Push the Cheese board with Red leading Blue by one point](./two-player-match.png)
+
+A local two-player match after Red scores the first point.
+
 ## Run it
 
 No build step, no dependencies - it's a static page:
@@ -38,3 +44,22 @@ fine silently.
 physics) in pure functions at the top so the tests can exercise it without a
 browser; the DOM wiring sits below. CI runs both commands on every push and
 pull request.
+
+## Architecture
+
+```mermaid
+flowchart TD
+    A["index.html and style.css: game screen and controls"] --> B["game.js: handle input and update play state"]
+    B --> C["Move players and check cheese, hazards and outcomes"]
+    C --> D["Update the page and play available sounds"]
+    E["Node tests"] --> F["Exported game logic without the browser UI"]
+```
+
+## Local setup
+
+```mermaid
+flowchart TD
+    A["Download or clone the repo"] --> B["Open index.html or serve the folder locally"]
+    A --> C["Node.js: npm run check"]
+    A --> D["Node.js: npm test"]
+```
