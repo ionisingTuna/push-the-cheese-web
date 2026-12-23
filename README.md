@@ -7,6 +7,12 @@ score. First to 3 wins.
 A web port of **Push the Cheese 2** (Solar2D/Lua, private repo
 `ionisingTuna/push-the-cheese-2`). Same rules, same 15-pixels-per-tap shove.
 
+## Screenshots
+
+![Push the Cheese board with Red leading Blue by one point](./two-player-match.png)
+
+A local two-player match after Red scores the first point.
+
 ## Run it
 
 No build step, no dependencies - it's a static page:
