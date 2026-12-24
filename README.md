@@ -4,8 +4,7 @@ Two players, one screen. Each player taps their own half of the screen to
 shove the cheese toward the opponent's edge. Get the cheese past the edge to
 score. First to 3 wins.
 
-A web port of **Push the Cheese 2** (Solar2D/Lua, private repo
-`ionisingTuna/push-the-cheese-2`). Same rules, same 15-pixels-per-tap shove.
+A web port of **Push the Cheese 2** (Solar2D/Lua). Same rules, same 15-pixels-per-tap shove.
 
 ## Screenshots
 
